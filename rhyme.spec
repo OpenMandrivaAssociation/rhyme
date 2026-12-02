@@ -1,7 +1,7 @@
 Summary:	A rhyming dictionary
 Name:		rhyme
 Version:	0.9
-Release:	9
+Release:	10
 License:	GPL+
 Group:		Databases
 URL:		https://rhyme.sourceforge.net/
